@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Dashboard - Example</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">Admin Interface</div>
+    <nav>
+      <a class="active" href="#"><span>📊</span>Dashboard</a>
+      <a href="#"><span>👥</span>Users</a>
+      <a href="#"><span>📁</span>Reports</a>
+      <a href="#"><span>⚙️</span>Settings</a>
+    </nav>
+    <div class="sidebar-footer">v1 · Example</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="search"><input placeholder="Search..." /></div>
+      <div class="top-actions">
+        <button class="btn">New</button>
+        <div class="avatar">FM</div>
+      </div>
+    </header>
+
+    <section class="content">
+      <div class="cards">
+        <div class="card">
+          <div class="card-title">Total Users</div>
+          <div class="card-value" id="usersCount">1,254</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Active Sessions</div>
+          <div class="card-value" id="sessions">342</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Pending Reports</div>
+          <div class="card-value" id="reports">12</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Server Load</div>
+          <div class="card-value" id="load">68%</div>
+        </div>
+      </div>
+
+      <div class="layout">
+        <div class="panel">
+          <h3>Overview</h3>
+          <div class="chart" id="chartPlaceholder">[Chart placeholder]</div>
+        </div>
+        <div class="panel">
+          <h3>Recent Activity</h3>
+          <ul class="activity" id="activityList">
+            <li>Admin created a report — 2m ago</li>
+            <li>User "azlan" updated profile — 12m ago</li>
+            <li>New signup: nur_m — 1h ago</li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+
+    <footer class="footer">© 2025 Your Company · Ready for GitHub Pages / Netlify</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
